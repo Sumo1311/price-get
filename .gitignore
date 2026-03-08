@@ -1,0 +1,22 @@
+# 数据文件
+data/
+ana/
+result/
+logs/
+reports/
+visualizations/
+
+# 环境文件
+.env
+venv/
+
+# 临时文件
+*.pyc
+__pycache__/
+
+# 配置文件
+cookies.json
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
